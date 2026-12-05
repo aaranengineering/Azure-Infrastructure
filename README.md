@@ -8,8 +8,8 @@ Infrastructure-as-code project managed with Terraform.
 - `.github/workflows/` — CI workflows for Terraform plans and deployments.
 
 Terraform uses the `aaranengineering` Terraform Cloud organization and the
-`Azure-Infrastructure` workspace. The current configuration includes the GitHub
-provider; Azure resources can be added as the infrastructure is developed.
+`Azure-Infrastructure` workspace. The configuration uses the AzureRM provider;
+Azure resources can be added as the infrastructure is developed.
 
 ## Workflows
 

@@ -2,13 +2,13 @@ terraform {
   required_version = ">= 1.3.0"
 
   required_providers {
-    github = {
-      source  = "integrations/github"
-      version = "~> 6.0"
+    azurerm = {
+      source  = "hashicorp/azurerm"
+      version = "~> 4.0"
     }
   }
 }
 
-provider "github" {
-  owner = var.github_owner
+provider "azurerm" {
+  features {}
 }
